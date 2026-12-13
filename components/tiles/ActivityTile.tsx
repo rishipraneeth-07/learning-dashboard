@@ -23,13 +23,7 @@ function generateActivityData() {
 
 const activityData = generateActivityData()
 
-const intensityColors = [
-  'bg-white/5',
-  'bg-amber-900/60',
-  'bg-amber-700/70',
-  'bg-amber-500/80',
-  'bg-amber-400',
-]
+
 
 export default function ActivityTile() {
   return (
