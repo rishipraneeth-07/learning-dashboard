@@ -81,17 +81,6 @@ create table courses (
 );
 ```
 
-Enable public read access:
-```sql
-alter table courses enable row level security;
-create policy "Allow public read" on courses for select to anon using (true);
-```
-
-### 5. Run the development server
-```bash
-npm run dev
-```
-
 
 
 
