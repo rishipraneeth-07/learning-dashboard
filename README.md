@@ -69,17 +69,6 @@ cp .env.example .env.local
 ```
 Fill in your Supabase credentials in `.env.local`
 
-### 4. Set up Supabase
-Create a `courses` table with this schema:
-```sql
-create table courses (
-  id uuid default gen_random_uuid() primary key,
-  title text not null,
-  progress integer not null,
-  icon_name text not null,
-  created_at timestamptz default now()
-);
-```
 
 
 
