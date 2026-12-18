@@ -50,24 +50,7 @@ Course data is fetched in `CourseGrid.tsx` using the Supabase JS client inside a
 
 
 
-## Getting Started
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/yourusername/learning-dashboard
-cd learning-dashboard
-```
-
-### 2. Install dependencies
-```bash
-npm install
-```
-
-### 3. Set up environment variables
-```bash
-cp .env.example .env.local
-```
-Fill in your Supabase credentials in `.env.local`
 
 
 
